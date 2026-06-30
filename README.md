@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Benjamin Wakida</h1>
 <h3 align="center">Business Computing Student | AWS Student Builder Group Leader @ MUBS | UiPath Student Developer Champion| Community Builder | Web3 & AI Developer | Event Organizer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kida256-glitch&label=Profile%20views&color=0e75b6&style=flat" alt="kida256-glitch" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kida256-glitch" alt="kida256-glitch" /></a> </p>
 
